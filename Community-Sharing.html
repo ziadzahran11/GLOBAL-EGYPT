@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Sharing - GoLocal Egypt</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="../css/communityStyle.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="../Assets/Images/link.png" alt="logo">
+            GoLocal Egypt
+        </div>
+        <div class="links">
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#destinations">Day Tours</a>
+      <a href="Community-Sharing.html">Community</a>
+    </div>
+        <div class="buttons">
+            <a href="login.html">Log in</a>
+            <a href="signup.html" class="signup">Sign up</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="community-hero">
+        <div class="container">
+            <h1>Share, Save & Make a Difference</h1>
+            <p>One platform for resource sharing, volunteer hosting, and building cultural bridges in Egypt</p>
+        </div>
+    </section>
+
+    <!-- Main Sections -->
+    <section class="community-sections">
+        <div class="container">
+            <!-- Resource Sharing Section -->
+            <div class="section resource-sharing">
+                <h2>💰 Share & Save on Your Journey</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <i class="fas fa-ticket-alt"></i>
+                        <h3>Ticket Sharing</h3>
+                        <p>Sell or transfer your unused tickets and avoid waste</p>
+                        <span class="stats">Save up to 50%</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <i class="fas fa-car"></i>
+                        <h3>Transport Sharing</h3>
+                        <p>Share rides and split travel costs with fellow travelers</p>
+                        <span class="stats">Save up to 70%</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <i class="fas fa-home"></i>
+                        <h3>Accommodation Sharing</h3>
+                        <p>Local rooms and apartments at affordable prices</p>
+                        <span class="stats">Prices from $15/night</span>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Sign Up & List</h4>
+                    <p>Create your account and list what you want to share or the help you need</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Connect</h4>
+                    <p>Get matched with travelers or volunteers based on your needs</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Share & Experience</h4>
+                    <p>Meet, share resources, and create meaningful connections</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host Form Section -->
+    <section class="host-form-section">
+        <div class="container">
+            <div class="host-form-container">
+                <h3>Become a Host in Our Community</h3>
+                
+                <form class="host-form">
+                    <!-- Service Type Selection -->
+                    <div class="service-type">
+                        <div class="service-option">
+                            <input type="checkbox" id="resource-sharing" name="service" value="resource">
+                            <label for="resource-sharing" class="service-label">
+                                <i class="fas fa-share-alt"></i>
+                                <h4>Resource Sharing</h4>
+                                <p>Share tickets, transportation, or accommodation</p>
+                            </label>
+                        </div>
+                        <div class="service-option">
+                            <input type="checkbox" id="volunteer-hosting" name="service" value="volunteer" checked>
+                            <label for="volunteer-hosting" class="service-label">
+                                <i class="fas fa-hands-helping"></i>
+                                <h4>Volunteer Hosting</h4>
+                                <p>Host volunteers in exchange for help</p>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Volunteer Hosting Section -->
+                    <div class="form-section">
+                        <h4>Volunteer Hosting Details</h4>
+                        
+                        <div class="form-group">
+                            <label for="accommodation-type">Type of Accommodation:</label>
+                            <select id="accommodation-type" required>
+                                <option value="">Select accommodation type</option>
+                                <option value="private-room">Private Room</option>
+                                <option value="shared-room">Shared Room</option>
+                                <option value="bed-in-dorm">Bed in Dormitory</option>
+                                <option value="camping">Camping Space</option>
+                            </select>
+                        </div>
+
+                       
+
+                        <div class="form-group">
+                            <label for="work-hours">Expected work hours per day:</label>
+                            <select id="work-hours" required>
+                                <option value="2-3">2-3 hours</option>
+                                <option value="3-4">3-4 hours</option>
+                                <option value="4-5">4-5 hours</option>
+                                <option value="5+">5+ hours</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="host-description">Describe your place and the volunteer opportunity:</label>
+                            <textarea id="host-description" rows="4" placeholder="Tell volunteers about your place, the work needed, and what makes it special..."></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Become a Host</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Available Opportunities -->
+    <section class="community-sections">
+        <div class="container">
+            <h2>Available Volunteer Opportunities</h2>
+            <div class="opportunities-grid">
+                <!-- Opportunity 1 -->
+                <div class="opportunity-card">
+                    <div class="opportunity-header">
+                        <div class="host-info">
+                            <h3>Ahmed's Family - Luxor</h3>
+                            <div class="host-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Luxor, Egypt
+                            </div>
+                            <div class="needs">
+                                <span class="badge">English Teaching</span>
+                                <span class="badge">Farm Help</span>
+                            </div>
+                            <div class="offer">
+                                <strong>Offers:</strong> Private room + 3 meals daily
+                            </div>
+                        </div>
+                    </div>
+                    <div class="opportunity-footer">
+                        <div class="rating">★★★★★ (24 reviews)</div>
+                        <button class="contact-btn">Contact Ahmed</button>
+                    </div>
+                </div>
+
+                <!-- Opportunity 2 -->
+                <div class="opportunity-card">
+                    <div class="opportunity-header">
+                        <div class="host-info">
+                            <h3>Nubian Heritage Farm - Aswan</h3>
+                            <div class="host-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Aswan, Egypt
+                            </div>
+                            <div class="needs">
+                                <span class="badge">Farming</span>
+                                <span class="badge">Building</span>
+                                <span class="badge">Cooking</span>
+                            </div>
+                            <div class="offer">
+                                <strong>Offers:</strong> Shared room + traditional meals
+                            </div>
+                        </div>
+                    </div>
+                    <div class="opportunity-footer">
+                        <div class="rating">★★★★☆ (18 reviews)</div>
+                        <button class="contact-btn">Contact Farm</button>
+                    </div>
+                </div>
+
+                <!-- Opportunity 2 -->
+                <div class="opportunity-card">
+                    <div class="opportunity-header">
+                        <div class="host-info">
+                            <h3>Nubian Heritage Farm - Aswan</h3>
+                            <div class="host-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Aswan, Egypt
+                            </div>
+                            <div class="needs">
+                                <span class="badge">Farming</span>
+                                <span class="badge">Building</span>
+                                <span class="badge">Cooking</span>
+                            </div>
+                            <div class="offer">
+                                <strong>Offers:</strong> Shared room + traditional meals
+                            </div>
+                        </div>
+                    </div>
+                    <div class="opportunity-footer">
+                        <div class="rating">★★★★☆ (18 reviews)</div>
+                        <button class="contact-btn">Contact Farm</button>
+                    </div>
+                </div>
+
+                <!-- Opportunity 3 -->
+                <div class="opportunity-card">
+                    <div class="opportunity-header">
+                        <div class="host-info">
+                            <h3>Red Sea Eco Lodge - Hurghada</h3>
+                            <div class="host-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Hurghada, Egypt
+                            </div>
+                            <div class="needs">
+                                <span class="badge">Eco Projects</span>
+                                <span class="badge">Tourism Help</span>
+                            </div>
+                            <div class="offer">
+                                <strong>Offers:</strong> Beachfront accommodation + diving
+                            </div>
+                        </div>
+                    </div>
+                    <div class="opportunity-footer">
+                        <div class="rating">★★★★★ (32 reviews)</div>
+                        <button class="contact-btn">Contact Lodge</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About GoLocal Egypt</h3>
+                    <p>We're dedicated to helping travelers discover authentic Egypt through local experiences, hidden gems, and cultural immersion.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="explore.html"><i class="fas fa-chevron-right"></i> Explore Destinations</a></li>
+                        <li><a href="food.html"><i class="fas fa-chevron-right"></i> Local Food Guide</a></li>
+                        <li><a href="community.html"><i class="fas fa-chevron-right"></i> Community Sharing</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Community</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Share Resources</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Host Volunteers</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Safety Guidelines</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Success Stories</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Become a Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Cairo, Egypt</a></li>
+                        <li><a href="#"><i class="fas fa-phone"></i> +20 123 456 7890</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i> info@golocalegypt.com</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Mon-Fri: 9AM - 5PM</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 GoLocal Egypt. All rights reserved. | Designed for Hurghada Web Competition</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
